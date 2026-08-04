@@ -1,4 +1,9 @@
 ﻿using Alura.Filmes;
+//using Locadora.PlataformaA;
+//using Locadora.PlataformaB;
+using VideoA = Locadora.PlataformaA.Video;
+using VideoB = Locadora.PlataformaB.Video;
+
 
 Filme capitaoAmerica = new("Capitão América",300, null);
 Filme homemDeFerro = new("Homem de Ferro", 320, null);
@@ -22,3 +27,11 @@ foreach (Filme f in lista)
 }
 
 arthur.MostrarFilmesAtuados();
+
+//Locadora.PlataformaA.Video videoA = new();
+//Locadora.PlataformaB.Video videoB = new();
+
+// apelido para o Video de cada plataforma
+
+VideoA video1 = new();
+VideoB video2 = new();
